@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="edge=IE">
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="mediaqueries.css">
+      <!-- Basic Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+      <!-- Filled Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+      <!-- Brand Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+      <title>NAFIZ JIWA PORTFOLIO</title>
+    </head>
+    <body>
+        <!-- NAVIGATION SECTION LARGER SIZE SCREEN-->
+        <nav id="desktop-nav">
+            
+            <div class="logo">
+                    <img 
+                     src="./assets/nafizjiwa-logo.png" 
+                     alt="nafiz jiwa logo"
+                     class="personal-logo"
+                    >
+            </div>
+            <div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+            </div>
+        </nav>
+        <!-- CREATE HAMBURGER MENU SMALLER SIZE SCREEN -->
+        <nav id="hamburger-nav">
+            <div class="logo">
+                <img 
+                     src="./assets/nafizjiwa-logo.png" 
+                     alt="nafiz jiwa logo"
+                     class="personal-logo"
+                    >
+            </div>
+            <div class="hamburger-menu">
+                <div class="hamburger-icon" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="menu-links">
+                    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                    <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                    <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+                </div>
+
+            </div>
+        </nav>
+        <!-- PROFILE SECTION -->
+        <section id="profile">
+            <div class="section__pic-container">
+                <img 
+                  class="profile-pic"
+                    src="./assets/portrait.jpeg"
+                 alt="nafiz jiwa profile picture"
+                 >
+            </div>
+
+            <div class="section__text">
+                <p class="section__text__p1">Hello I'm</p>
+                <h1 class="title">Nafiz Jiwa</h1>
+                <p class="section__text__p2">Frontend Developer</p>
+                <div class="btn-container">
+                    <button 
+                        class="btn btn-color-2" 
+                        onclick="window.open('./nafiz_jiwa_resume.docx')"
+                    >
+                    DownLoad CV
+                    </button>
+                    <button 
+                        class="btn btn-color-2" 
+                        onclick="location.href='./#contact'"
+                    >
+                    Contact info
+                    </button>
+                    <button 
+                     class="btn btn-color-2" 
+                     onclick="viewResume()"
+                    > View Resume 
+                    </button>
+                </div>
+                <div id="socials-container">
+                    <img 
+                        src="./assets/linkedInBlack.jpg"
+                        alt="My linkedIn Profile"
+                        class="icon" 
+                        onclick="location.href='https://www.linkedin.com/in/nafizjiwa/'"
+                    >
+                    <img 
+                        src="./assets/githubBlack.png"
+                        alt="My Github Profile"
+                        class="icon" 
+                        onclick="location.href='https://github.com/nafizjiwa'"
+                    >
+                    <img 
+                        src="./assets/email.jpg" 
+                        alt="My Email contact"
+                        class="icon email" 
+                        onclick="location.href='mailto:examplemail.@gmail.com'"
+                    >
+                    <img 
+                        src="./assets/codepen.jpg" 
+                        alt="My Codepen page"
+                        class="icon codepen"
+                        onclick="location.href='https://codepen.io/nafizjiwa'"
+                    >
+                    <img 
+                        src="./assets/codesandbox.png" 
+                        alt="My Codesandbox page"
+                        class="icon codepen"
+                        onclick="location.href='https://codesandbox.io/u/nafiz'"
+                    >
+                    
+                </div>
+            </div>
+            <div 
+                onclick="location.href='./#about'"
+                class="nextTab"
+            >
+                 <img 
+                    src="./assets/down_arrow.png" 
+                    alt="Arrow on side to move to next section"
+                    class="icon arrow"
+                >
+            </div>
+        </section>  
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <p class="section__text__p1">Get To Know More</p>
+            <h1 class="title">About Me</h1>
+            <div class="section-container">
+                <div class="section__pic-container">
+                    <img 
+                    src="./assets/know_more.jpeg"
+                    alt="Portrait Picture "
+                    class="about-pic"
+                    />
+                </div>
+                <div class="about-details-container">
+                    <div class="about-containers">
+                        <div class="details-container">
+                            <img 
+                            src="./assets/experience-icon.png" 
+                            alt="Experience icon"
+                            class="icon"
+                            >
+                            <h3>Experience</h3>
+                            <p>Years Experience <br>Frontend Developement</p>
+                        </div>
+                        <div class="details-container">
+                            <img 
+                            src="./assets/education.png" 
+                            alt="Education icon"
+                            class="icon"
+                            />
+                            <h3>Education</h3>
+                            <p>B.Sc. Degree <br>Bachelor of Science</p>
+                        </div>
+                   
+                    </div>
+                    <div class="text-container">
+                         <p>Analytical professional with a B.Sc. in Biochemistry and a corporate background in financial account management, transitioning into client-side software engineering. Certified Front-End Developer with deep expertise in building high-performance, responsive interfaces using React, JavaScript (ES6+), HTML5, and CSS3. Combines strong scientific logic, data analysis capabilities, and corporate stakeholder management skills to translate complex datasets into intuitive user experiences. Specialized in asynchronous workflows and optimizing development lifecycles to deliver high-impact global platform solutions.</p>
+                    </div>
+                </div>
+            </div>
+            <div 
+                onclick="location.href='./#experience'"
+                class="nextTab"
+            >
+                 <img 
+                    src="./assets/down_arrow.png" 
+                    alt="Arrow on side to move to next section"
+                    class="icon arrow_about"
+                >
+            </div>
+           
+        </section>
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience">
+            <p class="section__text__p1">Explore MY</p>
+            <h1 class="title">Experience</h1>
+            <div class="experience-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <h2 class="experience-sub-title">Frontend Development</h2>
+                        <div class="article-container">
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>HTML</h3>
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>JavaScript</h3>
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>CSS</h3>
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>REACT</h3>
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Material UI</h3>
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Redux</h3>
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>REST API's</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Graph SQL</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            
+                        </div>
+                    </div>
+                    <div class="details-container">
+                        <h2 class="experience-sub-title">Frontend Development</h2>
+                        <div class="article-container">
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>PostgresSQL</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Node JS</h3>
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Express JS</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Git</h3>
+                                    <p>Experienced</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Asynchronous Workflows</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Responsive Designs</h3>
+                                    <p>Intermediate</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Debugging</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./assets/checkmark_black.jpg" 
+                                    alt="Experience icon"
+                                    class="icon"
+                                />
+                                <div>
+                                    <h3>Ubuntu</h3>
+                                    <p>Basic</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- next section tab -->
+            <div 
+                onclick="location.href='./#projects'"
+                class="nextTab"
+            >
+
+                 <img 
+                    src="./assets/down_arrow.png" 
+                    alt="Arrow on side to move to projects section"
+                    class="icon arrow_experience"
+                >
+            </div>
+        </section>
+        <!-- PROJECTS SECTON -->
+        <section id="projects">
+            <p class="section__text__p1">Browse My Recent</p>
+            <h1 class="title">Projects</h1>
+            <div class="experience-details-container">
+                <div class="about-containers container-adjustment">
+
+                    <!-- SIMPLE JAVASCRIPT PROJECT -->
+                    <div class="details-container color-container container-adjustment">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/simple.png" 
+                                alt="Example of Basic Simple JavaScript App"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Simple and Basic Webpage</h2>
+                         <h5 class="project-tools">HTML CSS JAVASCRIPT</h5>
+                        <p class="project-description">This Application swithes the color of the background when the button is clicked</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/zayyanswebpagedeployedwithnetify'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://zayyans-webpage-deployed-with-netify.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STATIC REACT APP PROJECT -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/static.png" 
+                                alt="Static React App "
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Basic Static React App</h2>
+                         <h5 class="project-tools">HTML CSS JS REACT</h5>
+                        <p class="project-description">A basic static react application without props and states</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/nafizjiwa-react-project'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://staticreactwebpage.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT MEALMATRIX -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/mealmatrix.png" 
+                                alt="A Recipe App"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Zayyan's Meal Matrix App</h2>
+                        <h5 class="project-tools">HTML CSS JS REACT</h5>
+                        <p class="project-description">An App which retrieves a recipe from input ingredients.</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/zayyans-mealmatrix'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://zayyansmealmatrix.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- JAVASCRIPT CALCULATOR  -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/jscalculator.png" 
+                                alt="calculator app"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Javascript Calculator</h2>
+                        <h5 class="project-tools">HTML CSS JS</h5>
+                        <p class="project-description">An App which mimics a hand held calculator.</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/javascriptcalculator'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://jscalculatornj.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- JAVASCRIPT ANIMATED SLIDER-->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/simple.png" 
+                                alt="JS Animated slider Project"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Animated JS Slider</h2>
+                        <h5 class="project-tools">HTML CSS JS</h5>
+                        <p class="project-description">An App which allow the user to scroll through pictures with the current picture set as the background.</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/jsanimatedslider/tree/main'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://jsanimatedslider.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- RESPONSIVE HAMBURGER NAVBAR -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/responsivnavbar.png" 
+                                alt="Responsive Hamburger Navbar"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Responsive Hamburger NavBar</h2>
+                        <h5 class="project-tools">HTML CSS JS</h5>
+                        <p class="project-description">An App that shows how responsive and user friendly navigation bar can be.</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/ResponsiveHamburgerNavBar/tree/main'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://responsivehamburgernavbar.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- WEATHER APP -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/weather.png" 
+                                alt="A weather app of current weatehr of a few cities"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Simple API Weather App</h2>
+                        <h5 class="project-tools">HTML CSS JS</h5>
+                        <p class="project-description">An App which provides the current weather of a few USA cities</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/weatherapp/tree/main'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://6b08724f0fe971d945895d0d--javascriptappweather.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- DRUM MACHINE APP -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/drummachine.png" 
+                                alt="A DRUM MACHINE APP"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Drum Machine App</h2>
+                        <h5 class="project-tools">HTML CSS JS</h5>
+                        <p class="project-description">An App that displays keys to play different drum sounds</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/drummachine/tree/main'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://jsdrumsmachine.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SHOPPING CART  APP -->
+                    <div class="details-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/projects/shop.png" 
+                                alt="SHOP CART Example"
+                                class="project-img"
+                            >
+                        </div>
+                        <h2 class="experience-sub-title project-title">Shopping Cart App </h2>
+                        <h5 class="project-tools">HTML CSS JS</h5>
+                        <p class="project-description">An App allows a user to add items to a shopping cart.</p>
+                        <div class="btn-container">
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com/nafizjiwa/JS_shoppingcart/tree/main'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://6b0888f733001c85200f9345--javascriptshopcart.netlify.app/'"
+                            >
+                            Live Demo
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div 
+                onclick="location.href='./#contact'"
+                class="nextTab"
+            >
+                 <img 
+                    src="./assets/down_arrow.png" 
+                    alt="Arrow on side to move to next section"
+                    class="icon arrow_projects"
+                >
+            </div>
+        </section>
+        <!-- CONTACTS SECTION -->
+        <section id="contact">
+            <p class="section__text__p1">Get in Touch</p>
+            <h2 class="title">Contact Me</h2>
+            <div class="contact-info-upper-container">
+                <div class="contact-info-container contact1">
+                    <img 
+                        src="./assets/email.jpg" 
+                        alt="Email icon"
+                        class="icon contact-icon email-icon"
+                    />
+                    <p >
+                        <a 
+                        href="mailto:examplemail.@gmail.com"
+                        class="contacts contact-link">
+                            zifan.frontend.jsreact@gmail.com
+                        </a>
+                    </p>
+                </div>
+                <div class="contact-info-container contact1">
+                    <img 
+                        src="./assets/linkedInBlack.jpg" 
+                        alt="LinkedIn icon"
+                        class="icon contact-icon"
+                    />
+                    <p>
+                        <a
+                        class="contacts contact-link" 
+                        href="https://www.linkedin.com/in/nafizjiwa">
+                        My LinkedIn
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- FOOTER SECTION -->
+        <footer>
+            <nav class="footer-nav">
+                <div class="nav-links-container">
+                    <ul class="nav-links2">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul> 
+                </div>
+            </nav>
+            <p>Copyright &#169; 2023 Nafiz Jiwa. All Rights Reserved.</p>
+        </footer>
+        <a href="#" class="top">
+            <i class="bx bx-arrow-up"></i>
+        </a>
+        <script src="index.js" async defer></script>
+    </body>
+    
+</html>
+
+
+
+
+
+
+
+
+
+<!-- SECOND PROJECT SECTION USING GRID
+         <section id="project">
+                <p class="project-text">Browse My recent</p>
+                <h1 class="project-title">Projects</h1>
+                <div class="project-container">
+                    <div class="project-sub-container">
+                        <div class="individual-projects color-container">
+                            <div class="image-container">
+                                <img src="./assets/project1.jpeg" 
+                                    alt="Project 1"
+                                    class="image"/>
+                            </div>
+                            <h2 class="individual-projects-heading">Project1</h2>
+                            <div class="button-container">
+                                <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com'"
+                            >
+                            Live Demo
+                            </button>
+                            </div>
+                        </div>
+                        <div class="individual-projects color-container">
+                            <div class="image-container">
+                                <img src="./assets/project2.jpg" 
+                                    alt="Project 2"
+                                    class="image"/>
+                            </div>
+                            <h2 class="individual-projects-heading">Project2</h2>
+                            <div class="button-container">
+                               <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com'"
+                            >
+                            Live Demo
+                            </button>
+                            </div>
+                        </div>
+                        <div class="individual-projects color-container">
+                            <div class="image-container">
+                                <img src="./assets/project3.avif"
+                                     alt="Project 3"
+                                     class="image"/>
+                            </div>
+                            <h2 class="individual-projects-heading">Project3</h2>
+                            <div class="button-container">
+                               <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com'"
+                            >
+                            Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick="location.href='https://github.com'"
+                            >
+                            Live Demo
+                            </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+         </section>
+
+
+-->
